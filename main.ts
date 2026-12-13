@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Sorry I'm late — my cat sat on my keys, and legally she's a speed bump now.";
+  "Sorry I'm late — my cat filed a formal complaint on my keys and I had to attend the hearing.";
 
 mkdirSync("output", { recursive: true });
 writeFileSync("output/entry.txt", line + "\n", "utf8");
